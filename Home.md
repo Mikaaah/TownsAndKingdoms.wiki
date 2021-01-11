@@ -1,5 +1,3 @@
->For the Legacy Version of the Pack.
-[CLICK HERE](https://www.technicpack.net/modpack/towns-kingdoms-legacy.1796826)
 >![](https://www.bisecthosting.com/images/CF/Towns_and_Kingdoms/BH_TK_Header.png)
 
 > Towns & Kingdoms is a forge modpack supporting the latest release of Minecraft. Towns & Kingdoms is optimized for high-performance & stability, it is made to make the game as balanced as possible, making sure one mod doesn't outshine the other mods! Towns & Kingdoms is highly maintained, with an attempt of monthly updates & full support.
