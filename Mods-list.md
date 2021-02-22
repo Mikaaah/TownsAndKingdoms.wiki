@@ -66,18 +66,18 @@
 |Extra Boats|2.1.0|-|Spartan Weaponry & Shields|2.1.1|
 |Extractures|1.2|-|Step|1.0.3|
 |Extreme Reactors 2|2.0.21|-|Storage Drawers|8.2.2|
-|Fast Leaf Decay|v25|-|||
-|Fast Workbench|4.5.0|-|||
-|Flux Networks|6.1.6.11|-|||
-|Forgery|1.3.1|-|||
-|Framed Blocks|2.1|-|||
-|Framed Compact Drawers|2.2.0|-|||
-|FTB Backups|2.1.1.6|-|||
-|FTB Chunks|2.2.62|-|||
-|FTB Essentials|1.0.13|-|||
-|FTB GUI|2.1.39|-|||
-|FTB Quests|2.0.29|-|||
-|FTB Ranks|1.1.11|-|||
-|FTB Teams|1.0.15|-|||
-|FTB Ultimine|2.0.18|-|||
-|Furniture Mod|7.0.0|-|||
+|Fast Leaf Decay|v25|-|Strawgolems|1.9|
+|Fast Workbench|4.5.0|-|StructureGEL|1.7.5|
+|Flux Networks|6.1.6.11|-|Structurize|0.13.139-ALPHA|
+|Forgery|1.3.1|-|Subwild|1.1.2|
+|Framed Blocks|2.1|-|Supplementaterries|0.9.24b|
+|Framed Compact Drawers|2.2.0|-|Terraforged|0.2.7|
+|FTB Backups|2.1.1.6|-|Thermal Series|1.1.6|
+|FTB Chunks|2.2.62|-|Titanium|3.2.6|
+|FTB Essentials|1.0.13|-|Trashcans|1.0.7|
+|FTB GUI|2.1.39|-|Treechop|0.12.2|
+|FTB Quests|2.0.29|-|Upgrade Aquatic|3.0.1|
+|FTB Ranks|1.1.11|-|Valhelsia Structures||16.0.5
+|FTB Teams|1.0.15|-|Varient16x|0.17.4.3|
+|FTB Ultimine|2.0.18|-|Waystones|7.3.1|
+|Furniture Mod|7.0.0|-|YunsAPI|1.16.4-4|
