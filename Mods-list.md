@@ -1,15 +1,15 @@
 
 | Mods | Version |   -   | Mods | Version |
 |------|---------|------|------|---------|
-|Abnormals Core|3.0.6|-|||
-|AI-Improvements|0.3.0|-|||
-|Ambience|1.0.1|-|||
-|Antique Atlas|5.4.4|-|||
-|Antique Waystones|1.1|-|||
-|Appleskin|1.0.14|-|||
-|Applied Energistics 2|8.2.0|-|||
-|Aquaculture|2.1.15|-|||
-|Architects Palette|1.1.2|-|||
+|Abnormals Core|3.0.6|-|Geckolib|3.0.13|
+|AI-Improvements|0.3.0|-|Glazed Symmetry|1.0|
+|Ambience|1.0.1|-|Guard Villagers|1.1.8|
+|Antique Atlas|5.4.4|-|Illagers Wear Armor|1.0.4|
+|Antique Waystones|1.1|-|Immersive Cowardice|1.1|
+|Appleskin|1.0.14|-|Immersive Engineering|4.2.1.131|
+|Applied Energistics 2|8.2.0|-|Immersive Petroleum|3.1.0-2|
+|Aquaculture|2.1.15|-|Industrial Foregoing|3.2.9.2|
+|Architects Palette|1.1.2|-|Inspirations|1.2.2|
 |Architectury API|1.7.117|-|||
 |Ars Nouveau|1.11.5|-|||
 |Astral Sorcery|1.13.9|-|||
