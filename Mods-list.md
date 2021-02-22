@@ -10,7 +10,7 @@
 |Applied Energistics 2|8.2.0|-|Immersive Petroleum|3.1.0-2|
 |Aquaculture|2.1.15|-|Industrial Foregoing|3.2.9.2|
 |Architects Palette|1.1.2|-|Inspirations|1.2.2|
-|Architectury API|1.7.117|-|||
+|Architectury API|1.7.117|-|WIP||
 |Ars Nouveau|1.11.5|-|||
 |Astral Sorcery|1.13.9|-|||
 |Atmospheric|3.0.0|-|||
