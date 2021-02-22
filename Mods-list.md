@@ -1,6 +1,6 @@
 
-| Mods | Version |
-|------|---------|
+| Mods | Version | Mods | Version |
+|------|---------|------|---------|
 |Abnormals Core|3.0.6|
 |AI-Improvements|0.3.0|
 |Ambience|1.0.1|
@@ -34,6 +34,7 @@
 |Chocolate|1.3.0|
 |Citadel|1.6.0|
 |Clickmachine|4.3.0|
+|Cloth Config|4.11.14|
 |Clumps|6.0.0.14|
 |Cofh Core|1.1.6|
 |CommonCapabilities|2.5.5|
@@ -66,11 +67,17 @@
 |Extractures|1.2|
 |Extreme Reactors 2|2.0.21|
 |Fast Leaf Decay|v25|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|Fast Workbench|4.5.0|
+|Flux Networks|6.1.6.11|
+|Forgery|1.3.1|
+|Framed Blocks|2.1|
+|Framed Compact Drawers|2.2.0|
+|FTB Backups|2.1.1.6|
+|FTB Chunks|2.2.62|
+|FTB Essentials|1.0.13|
+|FTB GUI|2.1.39|
+|FTB Quests|2.0.29|
+|FTB Ranks|1.1.11|
+|FTB Teams|1.0.15|
+|FTB Ultimine|2.0.18|
+|Furniture Mod|7.0.0|
