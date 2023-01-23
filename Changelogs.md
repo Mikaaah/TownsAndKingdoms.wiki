@@ -1,5 +1,5 @@
 > «A New Dawn»<br />
-> ▬▬▬▬▬▬▬▬▬▬<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
 > ► Version 1.01<br />
 > ▔▔▔▔▔▔▔▔▔▔<br />
 > ✦ Updated ✦<br />
