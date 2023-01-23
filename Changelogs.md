@@ -6,5 +6,11 @@
 > ≫ Collective<br />
 > ≫ CraftTweaker<br />
 > ≫ Create Enchantment Industry<br />
-> ≫ 
+> ≫ Majrusz Library<br />
+> ≫ Majrusz's Progressive Difficulty<br />
 > ▔▔▔▔▔▔▔▔▔▔
+> ✦ Removed ✦<br />
+> ≫ Feathers > https://github.com/Mikaaah/TownsAndKingdoms/issues/10<br />
+> ≫ Elenai Dodge > https://github.com/Mikaaah/TownsAndKingdoms/issues/10<br />
+> ≫ Merchant Markers > Lagg Issues<br />
+> ≫ Default Settings > Not Required<br />
