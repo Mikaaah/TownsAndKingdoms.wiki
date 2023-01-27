@@ -33,4 +33,30 @@
 > **✦ Issues Resolved ✦**<br />
 > ≫ Fixed Currency Issue - https://github.com/Mikaaah/TownsAndKingdoms/issues/11<br />
 > ≫ Fixed Knight Quest Reward - https://github.com/Mikaaah/TownsAndKingdoms/issues/12<br />
+> <br />
+> <br />
+> ▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔<br />
+> <br />
+> <br />
+> **«A New Dawn»**<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> ► Version 1.03<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> **✦ Updated ✦**<br />
+> ≫ Create Enchantment Industry<br />
+> ≫ Malum<br />
+> ≫ Integrated Dungeons and Structures<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> **✦ Added ✦**<br />
+> ≫ Integrated API > New Dependency<br />
+> ≫ Upgrade Aquatic > https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic<br />
+> ≫ Atmospheric > https://www.curseforge.com/minecraft/mc-mods/atmospheric<br />
+> ≫ Autumnity > https://www.curseforge.com/minecraft/mc-mods/autumnity<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> **✦ Issues Resolved ✦**<br />
+> ≫ Market Balancing<br />
+> ≫ Fixed Recipes with Livingrock - https://github.com/Mikaaah/TownsAndKingdoms/issues/15<br />
+> ≫ Fixed Rubber Block Recipe - https://github.com/Mikaaah/TownsAndKingdoms/issues/14<br />
+> ≫ Removed Uncrafting of Essence - Balancing Issues<br />
+> ≫ Fixed Mobs not Spawning - Mobspawn Limit Tweaked<br />
 
