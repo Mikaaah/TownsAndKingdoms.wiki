@@ -1,6 +1,6 @@
->| Mod | Link |
->|------|---------|
->|[Tinkers Construct |[Curse]((https://www.curseforge.com/minecraft/mc-mods/tinkers-construct))
+>| Mod |
+>|------|
+>|Tinkers Construct |
 [Dragon Mounts: Legacy (by UnitKay9)](https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy)
 [Architectury API (Fabric/Forge) (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 [End Remastered (by jack_bagel)](https://www.curseforge.com/minecraft/mc-mods/endremastered)
