@@ -59,4 +59,43 @@
 > ≫ Fixed Rubber Block Recipe - https://github.com/Mikaaah/TownsAndKingdoms/issues/14<br />
 > ≫ Removed Uncrafting of Essence - Balancing Issues<br />
 > ≫ Fixed Mobs not Spawning - Mobspawn Limit Tweaked<br />
+> <br />
+> <br />
+> ▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔<br />
+> <br />
+> <br />
+> **«Age of Equipment»**<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> ► Version 1.04<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> **✦ Updated ✦**<br />
+> ≫ Create Enchantment Industry<br />
+> ≫ Malum<br />
+> ≫ Create<br />
+> ≫ FTB Chunks<br />
+> ≫ FTB Teams<br />
+> ≫ Abnormals Delight<br />
+> ≫ Boss Music<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> **✦ Added ✦**<br />
+> ≫ Peculiars > https://www.curseforge.com/minecraft/mc-mods/peculiars<br />
+> ≫ Create Crystal Clear > https://www.curseforge.com/minecraft/mc-mods/create-crystal-clear<br />
+> ≫ Create Stuff & Additions > https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions!<br />
+> ≫ Decorative Blocks > https://www.curseforge.com/minecraft/mc-mods/decorative-blocks/<br />
+> ≫ Simple RPC > https://www.curseforge.com/minecraft/mc-mods/simple-discord-rpc/<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+> **✦ Issues Resolved ✦**<br />
+> ≫ Extra Quests not being required for Pack Completion<br />
+> ≫ Mud Recipe<br />
+> ≫ Gaia Ingot Recipe<br />
+> ≫ Icequeen Quest - https://github.com/Mikaaah/TownsAndKingdoms/issues/16<br />
+> ≫ Scoria Recipe<br />
+> ≫ Create Chute Crashing<br />
+> ≫ Amethyst Automateable<br />
+> ▔▔▔▔▔▔▔▔▔▔<br />
+**✦ Removed ✦**<br />
+> ≫ Not Enough Crashes > Broken/Incompatible<br />
+> ≫ Undead Expansion > TPS Issues<br />
+
+
 
