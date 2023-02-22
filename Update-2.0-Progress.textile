@@ -4,8 +4,18 @@
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Updated ✦
 ≫ Armourer's Workshop
-≫ 
-≫ 
+≫ BrassAmber BattleTowers
+≫ Collective
+≫ CraftTweaker
+≫ Construction Wand
+≫ Create Crafts & Additions
+≫ CreateTweaker
+≫ CreativeCore
+≫ Curios API (Forge)
+≫ Entity Culling Fabric/Forge
+≫ First Join Message
+≫ FTB Library (Forge)
+≫ FTB Quests (Forge)
 ≫ 
 ≫ 
 ▔▔▔▔▔▔▔▔▔▔
