@@ -4,7 +4,6 @@
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Updated ✦
 ≫ Armourer's Workshop
-≫ BrassAmber BattleTowers
 ≫ Collective
 ≫ CraftTweaker
 ≫ Construction Wand
@@ -50,3 +49,4 @@
 ≫ Legendary Tooltips [Forge] > Replaced by Obscuria's Tooltips
 ≫ Necromancer & Giant Skeleton -  Does not fit/makes nether very anoying.
 ≫ Plus The End > Massive End Generation Lagg
+≫ Battletowers > Massive Worldgen issues.
