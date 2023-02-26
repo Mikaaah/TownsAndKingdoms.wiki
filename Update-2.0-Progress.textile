@@ -3,7 +3,6 @@
 ► Version 2.0
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Updated ✦
-≫ Armourer's Workshop
 ≫ Collective
 ≫ CraftTweaker
 ≫ Construction Wand
@@ -15,7 +14,8 @@
 ≫ First Join Message
 ≫ FTB Library (Forge)
 ≫ FTB Quests (Forge)
-≫ Galosphere
+≫ 
+≫ 
 ≫ Incendium
 ≫ Integrated API
 ≫ Kotlin for Forge
@@ -50,3 +50,5 @@
 ≫ Necromancer & Giant Skeleton -  Does not fit/makes nether very anoying.
 ≫ Plus The End > Massive End Generation Lagg
 ≫ Battletowers > Massive Worldgen issues.
+≫ Armourer's Workshop > Memory Issues
+≫ Galosphere > Not Working
