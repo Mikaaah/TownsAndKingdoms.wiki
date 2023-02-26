@@ -14,8 +14,12 @@
 ≫ First Join Message
 ≫ FTB Library (Forge)
 ≫ FTB Quests (Forge)
-≫ 
-≫ 
+≫ Adaptive Performance Tweaks: Mods
+≫ Balm (Forge Edition)
+≫ Crafting Tweaks
+≫ NetherPortalFix
+≫ Puzzles Lib [Forge & Fabric]
+≫ Waystones 
 ≫ Incendium
 ≫ Integrated API
 ≫ Kotlin for Forge
@@ -33,6 +37,12 @@
 ≫ Immersive Engineering
 ≫ Immersive Patroleum
 ≫ Bloodmagic
+≫ Mahou Tsukai
+≫ Enhanced Celestials
+≫ Angel Ring
+≫ Born in Chaos
+≫ Weapon Leveling
+≫ Builders Dimension
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Issues Resolved ✦
 ≫ 
