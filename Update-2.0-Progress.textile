@@ -2,63 +2,88 @@
 ▔▔▔▔▔▔▔▔▔▔
 ► Version 2.0
 ▔▔▔▔▔▔▔▔▔▔
-✦ Updated ✦
-≫ Collective
-≫ CraftTweaker
-≫ Construction Wand
-≫ Create Crafts & Additions
-≫ CreateTweaker
-≫ CreativeCore
-≫ Curios API (Forge)
-≫ Entity Culling Fabric/Forge
-≫ First Join Message
-≫ FTB Library (Forge)
-≫ FTB Quests (Forge)
-≫ Adaptive Performance Tweaks: Mods
-≫ Balm (Forge Edition)
-≫ Crafting Tweaks
-≫ NetherPortalFix
-≫ Puzzles Lib [Forge & Fabric]
-≫ Waystones 
-≫ Incendium
-≫ Integrated API
-≫ Kotlin for Forge
-≫ Savage & Ravage
-≫ Starter Kit
-≫ Tinkers Construct
-≫ ReAuth
-▔▔▔▔▔▔▔▔▔▔
 ✦ Added ✦
-≫ Loot Journal
-≫ Obscuria's Tooltips
-≫ Tinkers' JSON Things
-≫ Unusual End
-≫ Tool's Complement
-≫ Immersive Engineering
-≫ Immersive Patroleum
-≫ Bloodmagic
-≫ Mahou Tsukai
-≫ Enhanced Celestials
-≫ Angel Ring
-≫ Born in Chaos
-≫ Weapon Leveling
-≫ Builders Dimension
+≫ Angel Ring (by DenisMasterHerobrine)
+≫ Apotheosis (by Shadows_of_Fire)
+≫ Ars Scalaes (by Alexth99)
+≫ BisectHosting Server Integration Menu [FORGE] (by BisectHosting)
+≫ Blood Magic  (by WayofTime)
+≫ Blue Skies (by ModdingLegacy)
+≫ Born in Chaos (by mongoose_artist)
+≫ Caelus API (Forge) (by TheIllusiveC4)
+≫ ChoiceTheorem's Overhauled Village (by ChoiceTheorem)
+≫ Clay WorldGen (by EwyBoy)
+≫ Distant Worlds (by TANC57)
+≫ Easy Villagers (by henkelmax)
+≫ Elytra Slot (Fabric/Forge/Quilt) (by TheIllusiveC4)
+≫ End's Phantasm (by Lyof429)
+≫ Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons (by Corgi_Taco)
+≫ ForgeEndertech (by EnderLanky)
+≫ Heroic Death (by tfarecnim)
+≫ Hopo Better Underwater Ruins (by hoponopono1111)
+≫ Immersive Engineering (by BluSunrize)
+≫ Immersive Petroleum (by Flaxbeard)
+≫ Integrated Stronghold (by CraisinLord)
+≫ Json Things (by gigaherz)
+≫ Large Ore Deposits (by EnderLanky)
+≫ Loot Journal (by ObscuriaOfficial)
+≫ Mahou Tsukai (by stepcros)
+≫ Mo' Enchantments (by geosava)
+≫ Nullscape (by Starmute)
+≫ Organics (by Furti_Two)
+≫ Pam's HarvestCraft 2 - Crops (by pamharvestcraft)
+≫ Pam's HarvestCraft 2 - Food Core (by pamharvestcraft)
+≫ Pam's HarvestCraft 2 - Food Extended (by pamharvestcraft)
+≫ Pam's HarvestCraft 2 - Trees (by pamharvestcraft)
+≫ Polymorph (Forge) (by TheIllusiveC4)
+≫ Quark Oddities (by Vazkii)
+≫ Repurposed Structures (Forge) (by telepathicgrunt)
+≫ Simple Shops (by wolforce)
+≫ Skeleton Rising (by PlacekDobryPan)
+≫ Stardew Armory [Forge] (by genericZen)
+≫ Thermal Cultivation (by TeamCoFH)
+≫ Tinkers' JSON Things (by KnightMiner)
+≫ Tinkers' Levelling Addon (by Pyre540)
+≫ Tool's Complement (by TeamCoFH)
+≫ Towns and Towers (by Biban_Auriu)
+≫ Unusual End (by Sweetygamer)
+≫ Weapon Leveling (by GeradesoLukas)
+≫ YUNG's Better Nether Fortresses (Forge) (by YUNGNICKYOUNG)
+≫ Zombie Variants [Forge] (by kleiders3010)
+▔▔▔▔▔▔▔▔▔▔
+✦ New Features ✦
+≫ 200+ Quests Added
+≫ New Market System
+≫ 150+ New Recipes 
+≫ 40+ New Structures 
+≫ 100+ New Tools/Weapons - Integrated with Epic Fight 
+≫ 4 New Dimensions 
+≫ New Bosses! 
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Issues Resolved ✦
-≫ 
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/27
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/26
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/25
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/24
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/23
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Removed ✦
-≫ Pick Up Notifier [Forge & Fabric] Replaced by Loot Journal
-≫ ⚔️ RPG style More Weapons! - Extremely Unstable > https://github.com/Mikaaah/TownsAndKingdoms/issues/23
-≫ Adaptive Performance Tweaks (Bundle) - Clutter
-≫ Adaptive Performance Tweaks: Gamerules - Clutter
-≫ Adaptive Performance Tweaks: Spawn - Clutter/Keeps deleting entities
-≫ Adaptive Performance Tweaks: Login - Clutter
-≫ Breezy - Highly Unused/FPS Issues
-≫ FlashFyre's Enchantments - No Longer in Development/Unstable/Alot of Issues
-≫ Legendary Tooltips [Forge] > Replaced by Obscuria's Tooltips
-≫ Necromancer & Giant Skeleton -  Does not fit/makes nether very anoying.
-≫ Plus The End > Massive End Generation Lagg
-≫ Battletowers > Massive Worldgen issues.
-≫ Armourer's Workshop > Memory Issues
-≫ Galosphere > Not Working
+≫ Adaptive Performance Tweaks (Bundle) (by Kaworru) ≫ Causes Gameplay Related Issues
+≫ Adaptive Performance Tweaks: Gamerules (by Kaworru) ≫ Unused
+≫ Adaptive Performance Tweaks: Player Login Optimization and Protection (by Kaworru) ≫ Causes Gameplay Related Issues
+≫ Adaptive Performance Tweaks: Spawn (by Kaworru) ≫ Causes Item/Mobs Despawning Quickly.
+≫ Armourer's Workshop (by RiskyKen) ≫ Caused Crash Issue
+≫ Better Villages - Forge (by jtl_elisa) ≫ Replaced by ChoiceTheorem's Overhauled Village
+≫ BrassAmber BattleTowers (by sMilamber) ≫ Breaks Worldgen
+≫ Breezy (by Coda1552) ≫ Unused/Lagg Issues
+≫ Enlightened End (by MuffinsQw) ≫ Causes Severe TPS Drops in the End
+≫ FlashFyre's Enchantments (by f1ashfyre) ≫ Unregistered Enchantments, Broken - Replaced by Ma'Enchants
+≫ Galosphere (by orcinus73) ≫ Incompatible with Worldgen
+≫ Galosphere Delight (A Farmer's Delight Add-on) (by nocubeyt) ≫ See Previous Entry
+≫ Legendary Tooltips [Forge] (by Grend_G) ≫ Replaced by Obscuria Tooltips
+≫ Necromancer & Giant Skeleton (by bstylia14) ≫ Very Unstable/Unbalanced
+≫ Pick Up Notifier (by Fuzs_) ≫ Replaced By Loot Journal
+≫ Plus The End (by praizazdd7724) ≫ Replaced by End's Phantasm
+≫ Tinker Leveling (by embeddedt) ≫ Unbalanced - Replaced by Tinkers' Levelling Addon (It is now a Tool Upgrade)
+≫ YUNG's Better Strongholds (Forge) (by YUNGNICKYOUNG) ≫ Replaced By Integrated Stronghold
+≫ ⚔️ RPG style More Weapons! (by zrikon) ≫ Unbalanced/Developer Refuses Fixes.
