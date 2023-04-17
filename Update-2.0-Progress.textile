@@ -10,17 +10,19 @@
 ≫ Blood Magic  (by WayofTime)
 ≫ Blue Skies (by ModdingLegacy)
 ≫ Born in Chaos (by mongoose_artist)
+≫ Beautify (by P4ndariX0
 ≫ Caelus API (Forge) (by TheIllusiveC4)
 ≫ ChoiceTheorem's Overhauled Village (by ChoiceTheorem)
 ≫ Clay WorldGen (by EwyBoy)
 ≫ Distant Worlds (by TANC57)
 ≫ Easy Villagers (by henkelmax)
 ≫ Elytra Slot (Fabric/Forge/Quilt) (by TheIllusiveC4)
+≫ Expanded Caves [Forge] (by Rover656)
 ≫ End's Phantasm (by Lyof429)
 ≫ Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons (by Corgi_Taco)
 ≫ ForgeEndertech (by EnderLanky)
-≫ Heroic Death (by tfarecnim)
-≫ Hopo Better Underwater Ruins (by hoponopono1111)
+≫ Fixed Anvil Repair Cost (by Serilum)
+≫ FramedBlocks (by XFactHD)
 ≫ Immersive Engineering (by BluSunrize)
 ≫ Immersive Petroleum (by Flaxbeard)
 ≫ Integrated Stronghold (by CraisinLord)
@@ -29,7 +31,6 @@
 ≫ Loot Journal (by ObscuriaOfficial)
 ≫ Mahou Tsukai (by stepcros)
 ≫ Mo' Enchantments (by geosava)
-≫ Nullscape (by Starmute)
 ≫ Organics (by Furti_Two)
 ≫ Pam's HarvestCraft 2 - Crops (by pamharvestcraft)
 ≫ Pam's HarvestCraft 2 - Food Core (by pamharvestcraft)
@@ -39,8 +40,8 @@
 ≫ Quark Oddities (by Vazkii)
 ≫ Repurposed Structures (Forge) (by telepathicgrunt)
 ≫ Simple Shops (by wolforce)
-≫ Skeleton Rising (by PlacekDobryPan)
 ≫ Stardew Armory [Forge] (by genericZen)
+≫ Serene Shrubbery (by Ryukusu)
 ≫ Thermal Cultivation (by TeamCoFH)
 ≫ Tinkers' JSON Things (by KnightMiner)
 ≫ Tinkers' Levelling Addon (by Pyre540)
@@ -51,7 +52,7 @@
 ≫ Zombie Variants [Forge] (by kleiders3010)
 ▔▔▔▔▔▔▔▔▔▔
 ✦ New Features ✦
-≫ 200+ Quests Added
+≫ 150+ Quests Added
 ≫ New Market System
 ≫ 150+ New Recipes 
 ≫ 40+ New Structures 
@@ -60,6 +61,13 @@
 ≫ New Bosses! 
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Issues Resolved ✦
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/30
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/29
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/28
 ≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/27
 ≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/26
 ≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/25
@@ -70,10 +78,10 @@
 ≫ Adaptive Performance Tweaks (Bundle) (by Kaworru) ≫ Causes Gameplay Related Issues
 ≫ Adaptive Performance Tweaks: Gamerules (by Kaworru) ≫ Unused
 ≫ Adaptive Performance Tweaks: Player Login Optimization and Protection (by Kaworru) ≫ Causes Gameplay Related Issues
-≫ Adaptive Performance Tweaks: Spawn (by Kaworru) ≫ Causes Item/Mobs Despawning Quickly.
 ≫ Armourer's Workshop (by RiskyKen) ≫ Caused Crash Issue
 ≫ Better Villages - Forge (by jtl_elisa) ≫ Replaced by ChoiceTheorem's Overhauled Village
 ≫ BrassAmber BattleTowers (by sMilamber) ≫ Breaks Worldgen
+≫ Darker Depths >  Massive FPS Issues
 ≫ Breezy (by Coda1552) ≫ Unused/Lagg Issues
 ≫ Enlightened End (by MuffinsQw) ≫ Causes Severe TPS Drops in the End
 ≫ FlashFyre's Enchantments (by f1ashfyre) ≫ Unregistered Enchantments, Broken - Replaced by Ma'Enchants
