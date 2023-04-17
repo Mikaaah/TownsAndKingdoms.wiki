@@ -61,10 +61,14 @@
 ≫ New Bosses! 
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Issues Resolved ✦
-≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
-≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
-≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
-≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/3
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/38
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/37
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/36
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/35
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/34
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/33
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/32
+≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/31
 ≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/30
 ≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/29
 ≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/28
