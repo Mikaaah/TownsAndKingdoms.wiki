@@ -52,13 +52,16 @@
 ≫ Zombie Variants [Forge] (by kleiders3010)
 ▔▔▔▔▔▔▔▔▔▔
 ✦ New Features ✦
+≫ Alot of New Secrets & Features!
+≫ Tutorial & Updated Progression
+≫ A New Server
 ≫ 150+ Quests Added
 ≫ New Market System
 ≫ 150+ New Recipes 
 ≫ 40+ New Structures 
 ≫ 100+ New Tools/Weapons - Integrated with Epic Fight 
 ≫ 4 New Dimensions 
-≫ New Bosses! 
+≫ 8 New Bosses! 
 ▔▔▔▔▔▔▔▔▔▔
 ✦ Issues Resolved ✦
 ≫ https://github.com/Mikaaah/TownsAndKingdoms/issues/38
