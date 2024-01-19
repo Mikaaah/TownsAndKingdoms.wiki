@@ -157,9 +157,7 @@
 ≫ Ice And Fire Tweaker <br>
 ≫ Ice and Fire: Dragons <br>
 ≫ Ice and Fire: Dragonseeker <br>
-≫ ImmediatelyFast Reforged (Unofficial
-
-) <br>
+≫ ImmediatelyFast Reforged (Unofficial) <br>
 ≫ Immersive Weathering [FORGE] <br>
 ≫ Industrial Foregoing <br>
 ≫ Industrial Foregoing Tweaker <br>
