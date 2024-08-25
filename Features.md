@@ -19,7 +19,6 @@ The modpack comes with an extensive quest system, featuring over 1400 quests spr
 [MineColonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies) is a key component of this modpack, giving players the tools to create and manage their own colonies. This mod allows you to recruit citizens, assign jobs, and build infrastructure, transforming a small settlement into a bustling town. The strategic elements of managing resources, expanding your colony, and defending against threats add depth and replayability to the gameplay.
 
 ## Magic
-## Magic
 Magic in this modpack is a rich and varied experience, offering players multiple paths to explore the mystical arts. Whether you prefer the structured spellcasting of **[Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)**, the dark, ritualistic power of **[Malum](https://www.curseforge.com/minecraft/mc-mods/malum)**, the natural harmony of **[Botania](https://www.curseforge.com/minecraft/mc-mods/botania)**, or the classic spellcraft of **[Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks)**, there's something here for every aspiring mage.
 
 **Ars Nouveau** lets you craft your own spells from the ground up, giving you the freedom to create magical solutions tailored to your needs. Whether you're conjuring fireballs, healing allies, or automating your base with magical constructs, Ars Nouveau provides the tools to turn your imagination into reality.
