@@ -31,6 +31,54 @@ Finally, **Iron's Spells 'n Spellbooks** adds a classic touch to the magical lin
 
 With these powerful mods at your disposal, magic becomes a central element of your journey through the world, offering endless possibilities for creativity, power, and discovery.
 
+## Combat
+
+The **[Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)** mod transforms Minecraft's combat system into a more dynamic and visually engaging experience, reminiscent of action RPGs. This mod replaces the standard combat mechanics with a system that emphasizes timing, movement, and weapon variety, making every battle feel more intense and strategic.
+
+### How It Works
+Epic Fight overhauls the way combat functions in Minecraft by introducing new animations, attack styles, and a dedicated combat mode. When combat mode is active, your character will perform different actions based on the type of weapon you're wielding, whether it’s a sword, axe, or even bare fists.
+
+### Key Features
+- **Combat Mode Toggle (R)**: To switch between building and combat modes, simply press the `R` key. In combat mode, your character's movement and actions change to fit the more dynamic combat system. For instance, sprinting becomes a dodge roll, and standard attacks become combos and power strikes.
+
+- **Weapon-Specific Animations**: Each weapon type comes with its own set of animations and attack patterns. For example, wielding a sword allows you to perform quick slashes, while an axe delivers slower but more powerful strikes. The mod also supports shields, bows, and other weapons, each with its own unique combat style.
+
+### Weapon Types
+The **Epic Fight** mod supports a wide variety of weapon types, each with unique animations and combat styles. The available weapon types in the modpack include:
+
+- Swords
+- Katanas
+- Tachis
+- Spears
+- Battlestaffs
+- Daggers
+- Axes
+- Greatswords
+- Shields
+- Tridents
+- Bows
+- Crossbows
+
+### Mod Integration and Custom Support
+This modpack comes with full custom support for Epic Fight, seamlessly integrating it with every weapon in the game. In addition to vanilla weapons, the modpack specifically supports weapons from the following mods:
+
+- **[Simply Swords](https://www.curseforge.com/minecraft/mc-mods/simply-swords)**
+- **[Knaves' Needs](https://www.curseforge.com/minecraft/mc-mods/knaves-needs)**
+- **[L'Ender's Cataclysm](https://www.curseforge.com/minecraft/mc-mods/enders-cataclysm)**
+- **[The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)**
+- **[Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)**
+- **[Deeper & Darker](https://www.curseforge.com/minecraft/mc-mods/deeper-and-darker)**
+- **[Applied Energistics 2 (AE2)](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**
+- **[Better Nether](https://www.curseforge.com/minecraft/mc-mods/betternether)**
+- **[Better End](https://www.curseforge.com/minecraft/mc-mods/betterend)**
+- **[Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)**
+- **[Ice & Fire: Dragons](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons)**
+- **[Alex's Caves](https://www.curseforge.com/minecraft/mc-mods/alexs-caves)**
+- **[Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks)**
+- **[Botania](https://www.curseforge.com/minecraft/mc-mods/botania)**
+- **[Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)**
+- **[Malum](https://www.curseforge.com/minecraft/mc-mods/malum)**
+- **[Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs)**
 
 ## Automation
 Automation in this modpack is a central theme, driven by the incredible versatility of the **[Create](https://www.curseforge.com/minecraft/mc-mods/create)** mod. The entire progression system is built around **11 tiers** of custom recipes, meticulously designed to integrate **Create** with other major mods like **[Thermal Expansion](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion)**, **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**, and more.
