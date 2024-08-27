@@ -22,6 +22,31 @@ The journey to the End is no longer just about finding a stronghold and activati
 
 Paired with **[Integrated Stronghold](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold)**, the stronghold itself has been completely overhauled. The stronghold now features enhancements from mods like **Create**, **Alex's Mobs**, **Quark**, and **Mowzie's Mobs**. Expect intricate machinery, enhanced mob encounters, and the presence of powerful foes like the **Wroughtnaut** from Mowzie's Mobs. This makes the journey to the End not only longer but far more rewarding and challenging, culminating in a battle-ready stronghold that's as dangerous as it is awe-inspiring.
 
+## ► Building
+
+Building in this modpack is a dream come true for creative players, offering a vast array of blocks and decorative options that cater to every architectural style.
+
+### Modern Furniture
+- **[MrCrayfish's Furniture Mod: Refurbished](https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture)** brings a modern touch to your builds with a wide range of contemporary furniture pieces, perfect for creating sleek, stylish interiors.
+
+### Fantasy and Medieval Furniture
+- **[Handcrafted](https://www.curseforge.com/minecraft/mc-mods/handcrafted)** adds a collection of fantasy and medieval-style furniture, providing the perfect accents for castles, fortresses, and rustic homes.
+
+### Small Decorative Blocks
+- **[Beautify](https://www.curseforge.com/minecraft/mc-mods/beautify-decorate)** offers small decorative blocks that add the finishing touches to your builds, enhancing the atmosphere of any space.
+
+### Industrial and Mechanical Decor
+- **[Create Deco](https://www.curseforge.com/minecraft/mc-mods/create-deco)** integrates seamlessly with the **Create** mod, adding beautifully crafted, industrial-style decoration blocks that complement any mechanical build.
+
+### Expanded Building Blocks
+- **[Chipped](https://www.curseforge.com/minecraft/mc-mods/chipped)** dramatically expands your building palette with a plethora of new block variations, allowing for more detailed and creative designs.
+
+### Natural Building Materials
+In addition to these mods, the world generation mods **Better End**, **Better Nether**, **Oh The Biomes You'll Go (BYG)**, **Biomes O' Plenty (BOP)**, and **Regions Unexplored** provide an extensive range of natural blocks and building materials, further expanding your creative possibilities.
+
+### Summary
+Whether you're constructing a cozy cottage, a grand castle, or a futuristic factory, this modpack offers everything you need to bring your architectural visions to life.
+
 ## ► Mobs
 Mobs are made more diverse and interesting with mods like [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) and [Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs), which introduce a wide range of new creatures with unique behaviors and abilities. [Ice and Fire: Dragons](https://www.curseforge.com/minecraft/mc-mods/ice-and-fire-dragons) adds mythical beasts that bring both challenge and reward. These mods together create a dynamic and unpredictable world where every encounter can be thrilling and dangerous.
 
