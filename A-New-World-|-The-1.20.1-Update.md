@@ -1,4 +1,4 @@
-## ► 1.20.1 "A New World" Update
+## 1.20.1 "A New World" Update
 
 The **1.20.1 "A New World"** update marks a complete rework of the modpack, evolving from its previous **1.18.2** version to introduce a wealth of new content and improvements. This ambitious update has been over a year in the making, expanding the modpack from its original 7 chapters to 11 chapters of progression, offering players more depth, challenges, and rewards as they journey through the modded world.
 
