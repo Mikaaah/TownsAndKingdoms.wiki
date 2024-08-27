@@ -24,13 +24,13 @@ Mobs are made more diverse and interesting with mods like [Alex's Mobs](https://
 ## ► Building
 Building is a major focus in this modpack, with [Chipped](https://www.curseforge.com/minecraft/mc-mods/chipped) and [Domum Ornamentum](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum) providing a wide array of decorative blocks to enhance your structures. [Structurize](https://www.curseforge.com/minecraft/mc-mods/structurize) helps with planning and building large projects more efficiently. Additionally, [MineColonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies) allows players to build and manage thriving colonies, offering a strategic layer to your building endeavors.
 
-##► Quests
+## ► Quests
 The modpack comes with an extensive quest system, featuring over 1400 quests spread across 11 progression-based tabs, Exploration Tabs and More!. These quests cover various aspects of gameplay, including exploration, magic, technology, and more. The quests are designed to guide players through the modpack's content, providing rewards and goals that enhance the overall experience.
 
 ## ► MineColonies
 [MineColonies](https://www.curseforge.com/minecraft/mc-mods/minecolonies) is a key component of this modpack, giving players the tools to create and manage their own colonies. This mod allows you to recruit citizens, assign jobs, and build infrastructure, transforming a small settlement into a bustling town. The strategic elements of managing resources, expanding your colony, and defending against threats add depth and replayability to the gameplay.
 
-##► Magic
+## ► Magic
 Magic in this modpack is a rich and varied experience, offering players multiple paths to explore the mystical arts. Whether you prefer the structured spellcasting of **[Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)**, the dark, ritualistic power of **[Malum](https://www.curseforge.com/minecraft/mc-mods/malum)**, the natural harmony of **[Botania](https://www.curseforge.com/minecraft/mc-mods/botania)**, or the classic spellcraft of **[Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks)**, there's something here for every aspiring mage.
 
 **Ars Nouveau** lets you craft your own spells from the ground up, giving you the freedom to create magical solutions tailored to your needs. Whether you're conjuring fireballs, healing allies, or automating your base with magical constructs, Ars Nouveau provides the tools to turn your imagination into reality.
