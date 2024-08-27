@@ -1,7 +1,19 @@
 # Modpack Overview
 
 ## Exploration
-The modpack enriches the exploration experience with mods like [Integrated Dungeons and Structures](https://www.curseforge.com/minecraft/mc-mods/idas) and [Project: Vibrant Journeys](https://www.curseforge.com/minecraft/mc-mods/project-vibrant-journeys), which add unique biomes and structures to discover. [When Dungeons Arise](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise) offers new, challenging dungeons filled with treasures and dangers. Additionally, [Regions Unexplored](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored) expands the variety of environments, making every journey across the world feel fresh and exciting.
+
+Exploration in this modpack is a thrilling and diverse experience, enhanced by a combination of biome expansion, dungeon crawling, and an overhauled endgame.
+
+### Biome Expansion
+The world generation is enriched by the inclusion of **[Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)** and **[Oh The Biomes You'll Go](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-youll-go)**. These mods introduce a vast array of new biomes, each with unique landscapes, flora, and fauna. Whether you're traversing mystical forests, arid deserts, or vibrant meadows, these biomes add depth and variety to every exploration adventure.
+
+### Dungeons
+For those who crave adventure beneath the surface, **[Integrated Dungeons and Structures](https://www.curseforge.com/minecraft/mc-mods/idas)** offers an array of new dungeons filled with challenging enemies and hidden treasures. These dungeons are intricately designed, blending seamlessly with the world while providing unique and rewarding challenges. Whether you're a seasoned dungeon crawler or a newcomer, these structures will test your skills and reward your bravery.
+
+### Endgame Overhaul
+The journey to the End is no longer just about finding a stronghold and activating the portal. With **[End Remastered](https://www.curseforge.com/minecraft/mc-mods/end-remastered)**, the process becomes a grand adventure of its own. The End portal now requires 15 unique Eyes of Ender, each obtained through quests and challenges spread across the world. This change turns the quest for the End into a true test of exploration and endurance.
+
+Paired with **[Integrated Stronghold](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold)**, the stronghold itself has been completely overhauled. The stronghold now features enhancements from mods like **Create**, **Alex's Mobs**, **Quark**, and **Mowzie's Mobs**. Expect intricate machinery, enhanced mob encounters, and the presence of powerful foes like the **Wroughtnaut** from Mowzie's Mobs. This makes the journey to the End not only longer but far more rewarding and challenging, culminating in a battle-ready stronghold that's as dangerous as it is awe-inspiring.
 
 ## Caves
 The underground adventure is greatly enhanced with [Alex's Caves](https://www.curseforge.com/minecraft/mc-mods/alexs-caves), which introduces five new cave types that add complexity and interest to the mining experience. These new cave types make underground exploration more engaging and diverse. For more details, you can visit the [Alex's Caves Wiki](https://alexscaves.wiki.gg/wiki/Main_Page).
