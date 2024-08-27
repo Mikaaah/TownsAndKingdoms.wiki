@@ -1,4 +1,4 @@
-# Modpack Overview
+# Towns & Kingdoms 2, Modpack Information
 
 ## ► Exploration
 
