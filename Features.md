@@ -118,7 +118,7 @@ This modpack comes with full custom support for Epic Fight, seamlessly integrati
 - **[Malum](https://www.curseforge.com/minecraft/mc-mods/malum)**
 - **[Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs)**
 
-### The Skill Tree
+## ► The Skill Tree
 
 The **Passive Skilltree Mod** in this modpack introduces a deep and customizable skill tree, inspired by the complex and rewarding systems found in games like Path of Exile. This mod allows players to tailor their character's abilities to fit their preferred playstyle.
 
