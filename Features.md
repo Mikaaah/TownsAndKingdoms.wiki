@@ -118,6 +118,16 @@ This modpack comes with full custom support for Epic Fight, seamlessly integrati
 - **[Malum](https://www.curseforge.com/minecraft/mc-mods/malum)**
 - **[Mowzie's Mobs](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs)**
 
+### The Skill Tree
+
+The **Passive Skilltree Mod** in this modpack introduces a deep and customizable skill tree, inspired by the complex and rewarding systems found in games like Path of Exile. This mod allows players to tailor their character's abilities to fit their preferred playstyle.
+
+To gain skill points, the modpack features a custom-made item called the **Skill Point Scroll**. These scrolls can be obtained randomly through quests, adding an element of surprise and reward as you progress. Additionally, defeating bosses guarantees a Skill Point Scroll drop, ensuring that your most challenging victories are always rewarded with a chance to further enhance your character's capabilities.
+
+If you ever want to reset your skill tree, the modpack also includes a custom-made **Reset Scroll**. This scroll can also be obtained through questing, providing flexibility and allowing you to reallocate your skill points as you see fit.
+
+To access the skill tree, simply press the "O" key, and you'll be able to navigate the extensive array of skills available. With over 300 different skill points to choose from, the **Passive Skilltree Mod** allows for a highly personalized and strategic approach to character development, making every choice and point allocation meaningful.
+
 ## ► Automation
 Automation in this modpack is a central theme, driven by the incredible versatility of the **[Create](https://www.curseforge.com/minecraft/mc-mods/create)** mod. The entire progression system is built around **11 tiers** of custom recipes, meticulously designed to integrate **Create** with other major mods like **[Thermal Expansion](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion)**, **[Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)**, and more.
 
