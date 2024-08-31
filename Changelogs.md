@@ -550,7 +550,7 @@
 
 ## Github Changes
 
-### Issues Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/issues)
+### Issues Page [Link](https://github.com/Mikaaah/TownsAndKingdoms/issues)
 - Updated Issues Page 
 - Added Bug Template
 - Added Support Template
@@ -558,8 +558,8 @@
 - Added Feedback Template
 
 ### Wiki
-- Added Update Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/A-New-World-%7C-The-1.20.1-Update)
-- Added Features Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Features)
-- Added Screenshots Page - Empty Upload Screenshots in [Discord!](https://discord.gg/CRYk3uDPVt) [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Screenshots)
-- Added Progression Page - WIP [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Progression)
-- Updated Mods Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Modslist)
+- Added Update Page [Link](https://github.com/Mikaaah/TownsAndKingdoms/wiki/A-New-World-%7C-The-1.20.1-Update)
+- Added Features Page [Link](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Features)
+- Added Screenshots Page - Empty Upload Screenshots in [Discord!](https://discord.gg/CRYk3uDPVt) [Link](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Screenshots)
+- Added Progression Page - WIP [Link](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Progression)
+- Updated Mods Page [Link](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Modslist)
