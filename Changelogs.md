@@ -470,3 +470,102 @@ This section is currently under construction! 🔧 We're working hard to bring y
 
 ## Changes 
 ### Updated Resourcepack 
+- Changed GUI Textures
+- Updated Epic Fight Textures
+- New Item Textures
+- New Block Textures
+- Custom Mob Models (Fresh Animations)
+- Custom Ice & Fire Textures
+- Updated Sounds
+- New Textures for Mods
+- Renamed Items
+- Updated Lore
+
+### New Recipes
+- Changed All Mechanism Recipes
+- Changed All Old Custom Recipes
+- Changed Requirements for Items
+- Changed AE2 Recipes to Tier 6 Instead of 8 ~ 40 Hours Earlier Obtainable.
+- Changed Method for Recipes
+- Recoded All Recipes Crafttweaker >  Kubejs
+- New Recipes for Renewable Ores
+- New Recipe Methods (Ars Nouveau, Botania & More)
+- Removed Rocket Recipes/Nasa Workbench
+- Massive Crafting Using ~50 Mechanical Crafters Added
+- Compat Recipes
+- Made Twilight Blocks Craftable
+- New Unify Recipes (Made Everything Use the Same Resource Types)
+- Added New Crushing Recipes
+- Updated Format for Recipes
+- All Tiers (11) Have Been Split Into Seperate Scripts
+- Removed Recipes for Unused Items
+- Custom Recipes for Better End, Knaves Needs
+
+### Custom Items
+- Added New Custom Items
+- Updated Old Items
+- New Mechanisms
+- New Machine Blocks
+- New Quest Icons
+- New Blocks
+
+### Custom Made Enchants
+- **Multibreak** > Pickaxe Enchantment - Turns Pickaxe Into a 3x3
+- **Grapple** > Fishing Rod Enchantment - Turns Fishing Rod into a Grappling Hook - 3 Levels
+
+### Quests
+- Removed All Old Quests
+- Updated Tutorial
+- Updated Bulletin Board
+- Updated Market
+- Updated The Story
+- Divided Progression Quests Over 11 Tiers
+- Removed Subtiers (No Longer Needed)
+- Reduced The Amount of Useless Quests
+- Added Adventure Quest Tab 
+- Locked Dimensions Behind Quests
+- Updated Bosses Questline
+- Added Botania Questline
+- Added Malum Questline
+- Added Ars Nouveau Questline
+- Added Irons Spells & Spellbooks Questline
+- Added Item Collections Questline
+- Added The Eyes Questline
+- Added Minecolonies Questline
+- Added Custom Lootcrates
+- Lootcrates Custom Per Questline
+- Redid Currency System
+- Added Repeatable Quests
+- Updated Information on Questlines
+
+### Misc Changes
+- Added Weekly Missions (Reward Currency)
+- Added Custom Discord RPC
+- Added New Title & Icon
+- Updated Lang Files
+- Updated Configs
+- Nerfed Apotheosis 
+- Disabled Apotheosis Spawner Module
+- Disabled Chunkloading
+- Added Epic Fight Support to All Mods
+- Updated Old Support of Epic Fight Mods
+- Included New Weapontypes
+- Added Unique Chat Icons
+- Balanced Weapons & Armor
+- Added JEI Information
+
+## Github Changes
+
+### Issues Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/issues)
+- Updated Issues Page 
+- Added Bug Template
+- Added Support Template
+- Added Suggestion Template
+- Added Feedback Template
+
+### Wiki
+- Added Update Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/A-New-World-%7C-The-1.20.1-Update)
+- Added Features Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Features)
+- Added Screenshots Page - Empty Upload Screenshots in [Discord!](https://discord.gg/CRYk3uDPVt) [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Screenshots)
+- Added Progression Page - WIP [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Progression)
+- Updated Mods Page [<Link>](https://github.com/Mikaaah/TownsAndKingdoms/wiki/Modslist)
