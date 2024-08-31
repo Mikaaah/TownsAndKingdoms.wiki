@@ -1,11 +1,5 @@
-🚧 **Work in Progress** 🚧
-
-This section is currently under construction! 🔧 We're working hard to bring you more details soon. Stay tuned for updates! 📜✨
-
-
-
 # Towns & Kingdoms 2 - Changelog
-**- Version 3.0 - A New World**
+###**- Version 3.0 - A New World**
 
 
 ## ► Removed
