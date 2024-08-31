@@ -5,7 +5,7 @@ This section is currently under construction! 🔧 We're working hard to bring y
 
 
 # Towns & Kingdoms 2 - Changelog
-## Version 3.0 - A New World
+**- Version 3.0 - A New World**
 
 
 ## ► Removed
@@ -195,7 +195,6 @@ This section is currently under construction! 🔧 We're working hard to bring y
 - YDM's Weapon Master (by YourDailyModderx)
 - YUNG's Better Mineshafts (Forge) (by YUNGNICKYOUNG)
 - ♪ Boss Music Mod ♪ (by theexiiedfeiiow_)
-▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
 
 
 ## ► Updated
@@ -320,7 +319,7 @@ This section is currently under construction! 🔧 We're working hard to bring y
 - YUNG's Better Ocean Monuments (Forge) (by YUNGNICKYOUNG)
 - YUNG's Better Witch Huts (Forge) (by YUNGNICKYOUNG)
 - YUNG's Bridges (Forge) (by YUNGNICKYOUNG)
-▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+
 
 ## ► Added
 - [EMF] Entity Model Features [Fabric & Forge] (by traben_0)
@@ -468,4 +467,6 @@ This section is currently under construction! 🔧 We're working hard to bring y
 - Weapons of Miracles - epic fight (by reascer)
 - YetAnotherConfigLib (by isXander)
 - Zeta (by Vazkii)
-▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+
+## Changes 
+### Updated Resourcepack 
