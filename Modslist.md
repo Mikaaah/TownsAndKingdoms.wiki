@@ -238,6 +238,7 @@
 - ❱ **Prism** - *Grend_G* - Forge - 1.20.1 - [Link](https://www.curseforge.com/minecraft/mc-mods/prism-lib)
 - ❱ **Project: Vibrant Journeys** - *OrderedChaosDev* - Forge - 1.20.1 - [Link](https://www.curseforge.com/minecraft/mc-mods/project-vibrant-journeys)
 - ❱ **Puzzles Lib** - *Fuzs* - Forge - 1.20.1 - [Link](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib)
+- ❱ **PvP Flagging** - **Iron431** - Forge - 1.20.1 - [Link](https://www.curseforge.com/minecraft/mc-mods/pvp-flagging)
 - ❱ **Quark** - *Vazkii* - Forge - 1.20.1 - [Link](https://www.curseforge.com/minecraft/mc-mods/quark)
 - ❱ **Quests Additions** - *NaturaSpell* - Forge - 1.20.1 - [Link](https://www.curseforge.com/minecraft/mc-mods/quests-additions)
 - ❱ **Raw's Visual keybinder** - *rawlxxxviii* - Forge - 1.20.1 - [Link](https://www.curseforge.com/minecraft/mc-mods/raws-visual-keybinder)
