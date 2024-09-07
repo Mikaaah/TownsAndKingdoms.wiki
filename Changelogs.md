@@ -1,5 +1,5 @@
 # Towns & Kingdoms 2 - Changelog
-### **- Version 3.01 - Hotfix**
+# **- Version 3.01 - Hotfix**
 
 ## ► Removed 
 - Nothing
@@ -24,7 +24,7 @@
 
 ___________________________________________________
 
-### **- Version 3.0 - A New World**
+# **- Version 3.0 - A New World**
 
 
 ## ► Removed
