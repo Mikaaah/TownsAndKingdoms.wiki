@@ -1,4 +1,29 @@
 # Towns & Kingdoms 2 - Changelog
+### **- Version 3.01 - Hotfix**
+
+## ► Removed 
+- Nothing
+
+## ► Updated
+- Nothing
+
+## ► Added
+- Fast Leave Decay
+- Fast Workbench
+- Polymorph
+- Polymorph AE2 Addon
+
+## ► Fixed
+- Millstone Recipes from Crushingwheel
+- Quest Lagg (Mostly)
+- Crafting Lagg
+- Minecolonies Not Working in Rain
+- Slabs with Saw (Just Vanilla for Now)
+- Vertical Gearbox Uncraftable
+- Sand From Millstone
+
+___________________________________________________
+
 ### **- Version 3.0 - A New World**
 
 
