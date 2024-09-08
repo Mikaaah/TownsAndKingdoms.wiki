@@ -8,6 +8,7 @@
 - Nothing
 
 ## ► Added
+- Does it Tick
 - Let Me Despawn
 - Adaptive Performance Tweaks Spawn
 - MobOptimizations
