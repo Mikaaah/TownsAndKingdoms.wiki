@@ -1,4 +1,24 @@
 # Towns & Kingdoms 2 - Changelog
+# **- Version 3.02 - Hotfix 2**
+
+## ► Removed 
+- No See No Tick
+
+## ► Updated
+- Nothing
+
+## ► Added
+- Let Me Despawn
+- Adaptive Performance Tweaks Spawn
+- MobOptimizations
+- CoroUtil
+
+## ► Fixed
+- Mob Lagg (Hopefully)
+- Resolved Issue with High TPS Drops (Hopefully)
+
+___________________________________________________
+
 # **- Version 3.01 - Hotfix**
 
 ## ► Removed 
