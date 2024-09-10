@@ -1,4 +1,31 @@
 # Towns & Kingdoms 2 - Changelog
+# **- Version 3.03**
+
+## ► Removed 
+- 
+
+## ► Updated
+- Nothing
+
+## ► Added
+- Redirector
+- Ai Optimizations
+- NoSeeNoTick
+- Colored Hearts
+
+## ► Fixed
+- Mob Lagg (Especially Sheep)
+- Resolved Issue with High TPS Drops (Hopefully)
+- Hatch Time for Dragons Reduced to 7200 ticks, was 72000 (1 Hour)
+- Nerfed Vorpals 10x Dmg
+- Nerfed Enchant Levels
+- Reenabled Enchants
+- Fixed Issues with FPS Slightly.
+- Reduced Ram Usage
+- Fixed Major Issue with Mobspawning
+
+___________________________________________________
+
 # **- Version 3.02 - Hotfix 2**
 
 ## ► Removed 
