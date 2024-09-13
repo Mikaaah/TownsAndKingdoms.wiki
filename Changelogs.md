@@ -1,5 +1,81 @@
 # Towns & Kingdoms 2 - Changelog
-# **- Version 3.03**
+# **- Version 3.04**
+
+## ► Removed 
+- Adaptive Performance Tweaks > Breaks Corpse Mod
+- Ore Creeper > Unbalanced
+
+## ► Updated
+- EMF
+- ETF
+- Alex's Mobs
+- Ambient Sounds 6
+- Amendments
+- Apotheosis
+- Apothic Attributes
+- Apothic Curious
+- Artifacts
+- AzureLib
+- AzureArmor
+- Byzantine Style Pack for Minecolonies
+- CorgiLib
+- CraterLib
+- Create
+- Create: Interiors
+- Create: Steam 'n' Rails
+- Create: The Factory Must Grow
+- Cucumber Library
+- Dawn Of Time - Builder Edition 
+- Deeper and Darker
+- Dynamic FPS
+- Embeddium
+- Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons
+- Extra Compat
+- Framework
+- Harvest With Ease
+- In Control!
+- InsaneLib
+- Jade 🔍
+- Jade Addons (Forge)
+- Just Enough Items (JEI)
+- Knight Quest [Reforged]
+- Lodestone
+- Malum
+- MmmMmmMmmMmm (Target Dummy)
+- Moonlight Lib
+- Oh The Biomes We've Gone
+- Oh The Trees You'll Grow
+- ParCool! ~ Minecraft Parkour ~
+- Passive Skill Tree
+- Petrol's Parts (Create add-on)
+- Puzzles Lib [Forge & Fabric]
+- Relics
+- Simple Discord RPC
+- Simple Voice Chat
+- Stylecolonies
+
+## ► Added
+- TO Tweaks
+
+## ► Fixed
+- Minecolonies Blur Issue 
+- Cryptic Eye Advancement Incorrect
+- Corrupted Eye Advancement
+- Corpses Not Spawning
+- Tin Washing 
+- Fluix Crystal Recipe
+- Quartz Wrench Being Consumed
+- Unobtanium Recipe (Haunting)
+- Slab Chapter 1 Tagless
+
+## ►Features Added
+- Bulk Rubber Processing
+- Increased Claimchunks 100 > 250
+- Added Discord Tag for Official Servers
+
+___________________________________________________
+
+# **- Version 3.03h**
 
 ## ► Removed 
 - 
@@ -8,7 +84,6 @@
 - Nothing
 
 ## ► Added
-- Redirector
 - Ai Optimizations
 - NoSeeNoTick
 - Colored Hearts
