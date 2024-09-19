@@ -1,5 +1,38 @@
 # Towns & Kingdoms 2 - Changelog
-# **- Version 3.04**
+
+# **- Version 3.05**
+
+## ► Removed 
+- 
+
+## ► Updated
+- 
+
+## ► Added
+- Mana Unification
+- Oculus Flywheel Compat
+
+## ► Fixed & Changed
+- Buffed All Cataclysm Bosses
+- Buffed Alot of Other Bosses
+- Nerfed Coral Golem Spawnrate
+- Reworked Enderdragon Fight 
+- Reworked Wither Fight
+- Buffed Wither & Enderdragon
+- Added Igneous Extruder Recipes
+- Resolved Issue with Create Deco
+- Added Quark Chest Recipes (Deploy Plank Onto Chest)
+- Resolved Blank Disc Recipe
+- Resolved Space Machine Recipe
+- Resolved FTBChunks Interaction Issues with Lootr, Vendor Blocks & Sharestones
+- Nerfed Apotheosis Even More
+- Nerfed Charms from Apotheosis
+- Removed Flight Charm from being Made
+- Relic, Nerfed Leather Belt
+- Resolved Kinetic Motor Recipe
+___________________________________________________
+
+# **- Version 3.04h**
 
 ## ► Removed 
 - Adaptive Performance Tweaks > Breaks Corpse Mod
