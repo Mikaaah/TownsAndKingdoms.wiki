@@ -20,11 +20,11 @@ The current prerequisite-cost verifier counts **61 points** to each class gate a
 
 ## Plan before you spend
 
-Open the [Skilltree Planner](https://mikaaah.github.io/TownsAndKingdoms/skilltree-planner/). Choose one class and at most one matching subclass, then add the skills you want as goals. The planner follows every learned-skill prerequisite, counts shared prerequisites once, treats the starting origin as free, and shows a prerequisite-first purchase order.
+Open the [Skilltree Planner](https://mikaaah.github.io/TownsAndKingdoms/skilltree-planner/). Choose one class and at most one matching subclass, then add the skills you want as goals. The planner follows every learned-skill prerequisite, counts shared prerequisites once, treats the starting point as free, and shows a prerequisite-first purchase order.
 
-Professions and focus branches have no separate limit; all choices use the same point pool. Plans autosave in your browser. Download or load a JSON plan, copy a share link, or print the purchase order. Set the budget to your current or expected points; the recommended 150-point cap is editable and not enforced by the game.
+Profession and focus picks have no separate limit; they draw from the same point pool. Plans autosave in your browser. Download or load a JSON plan, copy a share link, or print your purchase order. The 150-point target is recommended and editable; the game script does not enforce it.
 
-The planner reads the published node and bonus data. It does not change tree layout or KubeJS definitions.
+The planner reads the published node and bonus data. It does not change the tree layout or KubeJS definitions.
 
 ## Current data
 
