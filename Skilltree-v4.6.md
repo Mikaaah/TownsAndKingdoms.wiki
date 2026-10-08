@@ -16,13 +16,15 @@ Every skill costs one point. The design recommends a **150-point cap**, so playe
 
 One class is selected. A subclass opens after Advanced class Rank IV. Profession mastery unlocks at branch Rank IV. Subclass Ascendancy follows Rank VIII commitments; Ranks IX–XVI stay available as optional deep specialization.
 
-A signature class-and-subclass route with shared entry costs about **89 points**. Full progression through the chosen class and subclass is about **133 points**. Three profession masteries add **45 points**, so that full combat path plus three professions is about **178 points**, beyond the recommended cap. These are source-script planning estimates.
+The current prerequisite-cost verifier counts **61 points** to each class gate and **89 points** to each subclass Ascendancy goal. These totals include required nodes, count shared prerequisites once, and treat the starting origin as free. They are useful route-planning totals; the recommended **150-point** budget is not enforced by the game.
 
-## Build and validate layout
+## Plan before you spend
 
-Open the [Skilltree Builder](https://mikaaah.github.io/TownsAndKingdoms/skilltree-builder/). It loads the generated node graph and current KubeJS template, lets you search and filter, drag nodes to unused grid cells, and exports both a layout JSON and a runtime script with an updated layout fingerprint. Keep node IDs and graph rules intact; changing a layout only changes coordinates.
+Open the [Skilltree Planner](https://mikaaah.github.io/TownsAndKingdoms/skilltree-planner/). Choose one class and at most one matching subclass, then add the skills you want as goals. The planner follows every learned-skill prerequisite, counts shared prerequisites once, treats the starting origin as free, and shows a prerequisite-first purchase order.
 
-The included `handbook-source/data/skilltree-v4.6.json` is extracted node data. Run the tree source after editing and validate in the game before shipping.
+Professions and focus branches have no separate limit; all choices use the same point pool. Plans autosave in your browser. Download or load a JSON plan, copy a share link, or print the purchase order. Set the budget to your current or expected points; the recommended 150-point cap is editable and not enforced by the game.
+
+The planner reads the published node and bonus data. It does not change tree layout or KubeJS definitions.
 
 ## Current data
 
